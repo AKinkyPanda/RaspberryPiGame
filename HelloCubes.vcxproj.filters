@@ -1,0 +1,255 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source">
+      <UniqueIdentifier>{9874e671-8509-4a31-8dc1-dc525e2aad71}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Headers">
+      <UniqueIdentifier>{507f9185-428d-4a2e-86c1-3e0d8632faf5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Headers\Resources">
+      <UniqueIdentifier>{02923e1b-279d-4008-a54d-dcda1cb1b8b1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets">
+      <UniqueIdentifier>{3c0947e9-3282-4e93-a0e0-5864d028dcbe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders">
+      <UniqueIdentifier>{fefdc142-340e-4465-8865-c012eef162c7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DearImGui">
+      <UniqueIdentifier>{02cef7d2-46e5-4d40-8bfa-fe83cfd9a2fa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Fonts">
+      <UniqueIdentifier>{dda539d7-c8bd-4960-94a0-0832dd0e596d}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Source\Graphics.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\MyFiles.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\ObjectModel.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="HelloCubes.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\CubeModel.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\ShipModel.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\TinyObjectLoader.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\MyShaders.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Input.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Camera.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\BulletPhysics.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\DebugDrawer.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Resources\ImGui\imgui_tables.cpp">
+      <Filter>DearImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="Resources\ImGui\imgui_widgets.cpp">
+      <Filter>DearImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="Resources\ImGui\imgui.cpp">
+      <Filter>DearImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="Resources\ImGui\imgui_draw.cpp">
+      <Filter>DearImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="Resources\ImGui\imgui_impl_opengl3.cpp">
+      <Filter>DearImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\imguiManager.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\LevelGenerator.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\EnemySpawner.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\EnemyGhost.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Headers\Graphics.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\MyFiles.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\ObjectModel.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\stb_image.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\CubeModel.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\ShipModel.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\tiny_obj_loader.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\MyShaders.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\Input.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\Camera.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\BulletPhysics.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\DebugDrawer.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Resources\ImGui\imgui_internal.h">
+      <Filter>DearImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="Resources\ImGui\imstb_rectpack.h">
+      <Filter>DearImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="Resources\ImGui\imstb_textedit.h">
+      <Filter>DearImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="Resources\ImGui\imstb_truetype.h">
+      <Filter>DearImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="Resources\ImGui\imconfig.h">
+      <Filter>DearImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="Resources\ImGui\imgui.h">
+      <Filter>DearImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="Resources\ImGui\imgui_impl_opengl3.h">
+      <Filter>DearImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\imguiManager.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\LevelGenerator.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\EnemySpawner.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Headers\EnemyGhost.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Resources\Textures\Harvey2.jpg">
+      <Filter>Headers\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Models\brian_01.png">
+      <Filter>Headers\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Models\brian_02.png">
+      <Filter>Headers\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Models\brian_03.png">
+      <Filter>Headers\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Models\brian_01_em.png">
+      <Filter>Headers\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Models\brian_02_em.png">
+      <Filter>Headers\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Models\brian_03_em.png">
+      <Filter>Headers\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Textures\Dice.png">
+      <Filter>Assets</Filter>
+    </Image>
+    <Image Include="Resources\Textures\wall.jpg">
+      <Filter>Headers\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Textures\awesomeface.png">
+      <Filter>Headers\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Textures\container2.png">
+      <Filter>Headers\Resources</Filter>
+    </Image>
+    <Image Include="Resources\Textures\container2_specular.png">
+      <Filter>Headers\Resources</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Models\brian_01.mtl">
+      <Filter>Headers\Resources</Filter>
+    </None>
+    <None Include="Resources\Models\brian_02.mtl">
+      <Filter>Headers\Resources</Filter>
+    </None>
+    <None Include="Resources\Models\brian_03.mtl">
+      <Filter>Headers\Resources</Filter>
+    </None>
+    <None Include="Shaders\Singular_Color.vert">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\Light_Cube.frag">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\Light_Cube.vert">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\Singular_Color.frag">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Resources\Models\FinalBaseMesh.mtl">
+      <Filter>Headers\Resources</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\Models\brian_01.obj">
+      <Filter>Headers\Resources</Filter>
+    </Resource>
+    <Resource Include="Resources\Models\brian_02.obj">
+      <Filter>Headers\Resources</Filter>
+    </Resource>
+    <Resource Include="Resources\Models\brian_03.obj">
+      <Filter>Headers\Resources</Filter>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="Shaders\Default.frag">
+      <Filter>Shaders</Filter>
+    </Text>
+    <Text Include="Shaders\Default.vert">
+      <Filter>Shaders</Filter>
+    </Text>
+  </ItemGroup>
+  <ItemGroup>
+    <Object Include="Resources\Models\FinalBaseMesh.obj">
+      <Filter>Headers\Resources</Filter>
+    </Object>
+  </ItemGroup>
+  <ItemGroup>
+    <Font Include="Resources\Fonts\Oswald-Regular.ttf">
+      <Filter>Fonts</Filter>
+    </Font>
+  </ItemGroup>
+</Project>
